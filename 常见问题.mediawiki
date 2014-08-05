@@ -1,4 +1,4 @@
-本文列举一些使用脚本是常见的问题。如果您发现了脚本的缺陷、希望提出功能建议或者希望推送代码到这个项目，请阅读[https://github.com/tiansh/yawf/blob/master/CONTRIBUTING.mediawiki CONTRIBUTING]。
+本文列举一些使用脚本是常见的问题。如果您发现了脚本的缺陷、希望提出功能建议或者希望推送代码到这个项目，请阅读[https://github.com/tiansh/yawf/blob/master/CONTRIBUTING.mediawiki CONTRIBUTING]。如果您的问题不在这里，您可以直接[http://weibo.com/tsh90/weibo 在微博上私信联系我]。
 
 == 安装与卸载脚本 ==
 
