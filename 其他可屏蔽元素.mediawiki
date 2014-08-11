@@ -1,8 +1,14 @@
 === 搜索框的热搜词 ===
-热搜词需要使用ABP过滤：<code>http://s.weibo.com/ajax/jsonp/suggestion?ver=1&cuid=*</code>
+热搜词需要使用ABP过滤。
+<source>http://s.weibo.com/ajax/jsonp/suggestion?ver=1&cuid=*</source>
 
 === 导航栏变单色去半透明 ===
 <source lang="css">.WB_global_nav { background: #333 !important; }</source>
 
 === 去除背景图片 ===
-<source lange="css">.W_miniblog_fb { background: #ddd !important; }</source>
+<source lange="css">
+.W_miniblog, .S_profile .W_miniblog { padding-top: 40px !important; }
+.W_miniblog_fb { background: #ddd; }
+.profile_top { margin-top: 0px !important; }
+</source>
+
