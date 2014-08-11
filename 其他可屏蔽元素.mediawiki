@@ -1,7 +1,5 @@
-== 搜索框的热搜词 ==
-ABP规则： <code>http<span></span>://s.weibo.<span></span>com/ajax/jsonp/suggestion?ver=1&cuid=*</code>
+'''搜索框的热搜词'''<br />
+热搜词需要使用ABP过滤：<code>http<span></span>://s.weibo.<span></span>com/ajax/jsonp/suggestion?ver=1&cuid=*</code>
 
-== 导航栏变单色去半透明 ==
-<source lang="css">
-.WB_global_nav { background: #333 !important; }
-</source>
+'''导航栏变单色去半透明'''<br />
+<source lang="css">.WB_global_nav { background: #333 !important; }</source>
