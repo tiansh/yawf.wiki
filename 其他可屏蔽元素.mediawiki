@@ -1,6 +1,5 @@
-=== 搜索框的热搜词 ===
-热搜词需要使用ABP过滤。
-<source>http://s.weibo.com/ajax/jsonp/suggestion?ver=1&cuid=*</source>
+=== 搜索框 ===
+请参阅：[tiansh.github.io/yawf/weibo_search.html 添加新浪微博的搜索到您的浏览器搜索框中]。
 
 === 导航栏变单色去半透明 ===
 <source lang="css">.WB_global_nav { background: #333 !important; }</source>
