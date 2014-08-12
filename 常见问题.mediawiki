@@ -1,5 +1,7 @@
 本文列举一些使用脚本是常见的问题。如果您发现了脚本的缺陷、希望提出功能建议或者希望推送代码到这个项目，请阅读[https://github.com/tiansh/yawf/blob/master/CONTRIBUTING.mediawiki CONTRIBUTING]。如果您的问题不在这里，您可以直接[http://weibo.com/tsh90/weibo 在微博上私信联系我]。
 
+如果您希望获得更多关于“自定义 CSS”的参考，您可以查阅[https://github.com/tiansh/yawf/wiki/%E5%85%B6%E4%BB%96%E5%8F%AF%E5%B1%8F%E8%94%BD%E5%85%83%E7%B4%A0 其他可屏蔽元素]。
+
 == 安装与卸载脚本 ==
 
 
@@ -105,6 +107,9 @@
 
 CSS（层叠样式表）是描述网页排版的一种计算机语言。自定义 CSS 提供高级的修改版面的方式。由于脚本的设置是随用户不同而区分的，所以脚本需要等页面加载好后才能应用这些样式。如果希望样式及早生效，建议使用 [https://addons.mozilla.org/zh-CN/firefox/addon/stylish/ Stylish 扩展] 。
 
+您可以查阅[https://github.com/tiansh/yawf/wiki/%E5%85%B6%E4%BB%96%E5%8F%AF%E5%B1%8F%E8%94%BD%E5%85%83%E7%B4%A0 其他可屏蔽元素]获取更多关于自定义 CSS 的参考。
+
 ==== 我设置的 CSS 隐藏了漏斗图标或设置窗口 ====
 
 如果您设置的 CSS 隐藏了漏斗图标，您还可以在新浪微博页面上，点击 GreaseMonkey 的猴子图标右侧的下拉箭头，从菜单中找到用户脚本命令下的编辑微博自定义 CSS ，并在其中取消掉您之前的设置。该设置方式仅供因错误的设置导致不能打开设置界面时使用。
+
