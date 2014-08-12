@@ -25,8 +25,9 @@
 
 === 合并两侧栏后导航栏宽度 ===
 
-如果导航栏屏蔽掉了“应用”和“游戏”的链接，可以使用下面这段 CSS 使顶栏变窄
+如果导航栏屏蔽掉了“应用”和“游戏”的链接，或者隐藏了搜索框，可以使用下面这段 CSS 使顶栏变窄：
 <source lang="css">
-.gn_header { width: 830px !important; }
-.WB_global_nav .gn_search { position: absolute !important; left: 290px !important; }
+body[yawf-merge-left] .gn_header { width: 830px !important; }
+body[yawf-merge-left] .WB_global_nav .gn_search { position: absolute !important; left: 290px !important; }
 </source>
+
