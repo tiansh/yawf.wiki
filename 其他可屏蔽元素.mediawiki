@@ -12,5 +12,22 @@
 .profile_top { margin-top: 0px !important; }
 </source>
 
+=== 左上角微博图标 ===
+<source lang="css">
+.gn_logo_v2 { visibility: hidden !important; }
+.gn_nav { margin: 0 !important; }
+</source>
+
 === 中栏微博发布框 ===
 <source lang="css">#pl_content_publisherTop { display: none !important; }</source>
+
+=== 右侧返回顶部按钮 ===
+<source lang="css">#base_scrollToTop { display: none !important }</source>
+
+=== 合并两侧栏后导航栏宽度 ===
+
+如果导航栏屏蔽掉了“应用”和“游戏”的链接，可以使用下面这段 CSS 使顶栏变窄
+<source lang="css">
+.gn_header { width: 830px !important; }
+.WB_global_nav .gn_search { position: absolute !important; left: 290px !important; }
+</source>
