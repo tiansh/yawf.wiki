@@ -13,7 +13,7 @@
 
 === 左上角微博图标 ===
 <source lang="css">
-.gn_logo_v2 { visibility: hidden !important; }
+.WB_global_nav .gn_logo_v2, .WB_global_nav .logo_medium_v2, .WB_global_nav .logo_govern_v2, .WB_global_nav .logo_enterprise_v2 { visibility: hidden !important; }
 .gn_nav { margin: 0 !important; }
 </source>
 
