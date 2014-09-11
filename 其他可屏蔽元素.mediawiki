@@ -29,7 +29,7 @@
 <source lang="css">
 body[yawf-merge-left] .gn_header { width: 830px !important; }
 body[yawf-merge-left] .WB_global_nav .gn_search { position: absolute !important; left: 290px !important; }
-.gn_topmenulist.gn_tips { left: 638px; }
+body[yawf-merge-left] .gn_topmenulist.gn_tips { left: 638px; }
 </source>
 
 === 自定义折叠微博样式 ===
