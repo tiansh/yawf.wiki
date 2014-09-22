@@ -140,13 +140,13 @@ CSS（层叠样式表）是描述网页排版的一种计算机语言。自定�
 
 == 扩展与订阅列表 ==
 
-脚本当前提供一个简单的扩展接口，方便大家共享自己的设置。
+脚本当前提供一个简单的扩展接口，方便大家共享自己的设置。详细的关于扩展的信息，请参考 [https://github.com/tiansh/xyawf tiansh/xyawf] 。
 
 === 编写 ===
 
-如果您希望向他人共享您的关键字、账号等黑白灰名单，您可以在脚本上导出脚本的设置，然后使用[http://tiansh.github.io/yawf/subscribe_creator.html 创建工具]创建脚本。
+如果您希望向他人共享您的关键字、账号等黑白灰名单，您可以在脚本上导出脚本的设置，然后使用[http://tiansh.github.io/xyawf/subscribe_creator.html 创建工具]创建脚本。
 
-如果您需要编写扩展与订阅，请参考[https://github.com/tiansh/yawf/wiki/%E6%89%A9%E5%B1%95%E4%B8%8E%E8%AE%A2%E9%98%85%E5%88%97%E8%A1%A8 扩展与订阅列表]。
+如果您希望制作有更高定制性的脚本，请参考 [https://github.com/tiansh/xyawf tiansh/xyawf] 中的说明。
 
 === 怎样设置启用 ===
 
