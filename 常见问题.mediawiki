@@ -217,7 +217,9 @@ Google Chrome 浏览器用户可以先安装“Tampermonkey”以支持该脚本
 
 === Opera （欧朋） ===
 
-Opera 浏览器用户可以先安装“Tampermonkey Beta”或“暴力猴”以支持该脚本。
+Opera 浏览器用户可以先安装“Tampermonkey Beta”以支持该脚本。
+
+脚本在 Opera 12 + 暴力猴 下无法使用。
 
 === 目前已知的兼容性问题 ===
 
