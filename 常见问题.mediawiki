@@ -6,9 +6,20 @@
 
 === 如何安装脚本 ===
 
+==== Mozilla Firefox ====
+
 对于 Firefox 浏览器的用户，您首先需要安装 [https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/ GreaseMonkey 扩展]。安装并重启浏览器后，[https://tiansh.github.io/yawf/ 打开项目主页https://tiansh.github.io/yawf/] 点击安装脚本按钮。在弹出的对话框中确认安装即可。
 
 其他浏览器的用户可以使用类似 GreaseMonkey 的工具，如Tampermonkey或暴力猴，安装该脚本，但会有一些兼容性的问题。作者不对使用其他浏览器的用户遇到的问题负责。
+
+==== Opera 或 Google Chrome ====
+
+Opera 浏览器（需要新版 Opera ，Opera 12 下无法使用）用户可以先安装“Tampermonkey Beta”以支持该脚本。<br />
+Google Chrome 浏览器用户可以先安装“Tampermonkey”以支持该脚本。
+
+目前已知的兼容性问题：
+* 无法使用右键菜单创建过滤器
+* 设置中自定义 CSS 的输入框排版有点小问题
 
 ==== 安装后没有变化或者排版混乱 ====
 
@@ -207,21 +218,3 @@ CSS（层叠样式表）是描述网页排版的一种计算机语言。自定�
 * 如果您安装了其他扩展脚本，您将看到一个新的“扩展”选项卡，里面有扩展脚本的设置项。
 
 
-== 其他浏览器上使用该脚本 ==
-
-本脚本设计只支持 Mozilla Firefox 浏览器，但脚本仍然可以在其他浏览器上安装和使用该脚本。作者不对在其他浏览器上使用的问题负责。
-
-=== Google Chrome （库容） ===
-
-Google Chrome 浏览器用户可以先安装“Tampermonkey”以支持该脚本。
-
-=== Opera （欧朋） ===
-
-Opera 浏览器用户可以先安装“Tampermonkey Beta”以支持该脚本。
-
-脚本在 Opera 12 + 暴力猴 下无法使用。
-
-=== 目前已知的兼容性问题 ===
-
-* 无法使用拖拽创建过滤器
-* 无法使用右键菜单创建过滤器
