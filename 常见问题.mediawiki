@@ -14,8 +14,9 @@
 
 ==== Opera 或 Google Chrome ====
 
-Opera 浏览器（需要新版 Opera ，Opera 12 下无法使用）用户可以先安装“Tampermonkey Beta”以支持该脚本。<br />
-Google Chrome 浏览器用户可以先安装“Tampermonkey”以支持该脚本。
+Opera 浏览器（需要 Webkit 版 Opera ，Opera 12 下无法使用）用户可以先安装[https://addons.opera.com/zh-cn/extensions/details/tampermonkey-beta/?display=en Tampermonkey Beta]以支持该脚本。<br />
+Google Chrome 浏览器用户可以先安装[https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo Tampermonkey]以支持该脚本。
+Chromium, Safari 及其他 webkit 内核浏览器可以参考以上的安装方式安装，但我本人不对这些浏览器上出现的任何情况作保证。
 
 目前已知的兼容性问题：
 * 无法使用右键菜单创建过滤器
