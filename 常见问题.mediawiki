@@ -42,7 +42,7 @@ Chromium 及其他 webkit 内核浏览器可以参考 Chrome 的安装方式安�
 
 ==== 隐私与安全 ====
 
-请确认您安装的脚本是否来自以下页面之一（随选择的语言不通，网址中语言部分可能会有少许不同）：
+请确认您安装的脚本是否来自以下页面之一（随选择的语言不同，网址中语言部分可能会有少许不同）：
 * 脚本主页： <b>https:/<span></span>/tiansh.github.<span></span>io/yawf/</b>zh-cn<b>.html</b>
 * OpenUserJS： <b>https:/<span></span>/openuserjs.<span></span>org/scripts/ts/Yet_Another_Weibo_Filter</b>
 * Greasy Fork： <b>https:/<span></span>/greasyfork.<span></span>org/</b>zh-CN<b>/scripts/3249-yet-another-weibo-filter</b>
