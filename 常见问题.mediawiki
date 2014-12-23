@@ -6,21 +6,49 @@
 
 === 如何安装脚本 ===
 
-==== Mozilla Firefox ====
+==== Mozilla Firefox （推荐） ====
 
-对于 Firefox 浏览器的用户，您首先需要安装 [https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/ GreaseMonkey 扩展]。安装并重启浏览器后，[https://tiansh.github.io/yawf/ 打开项目主页https://tiansh.github.io/yawf/] 点击安装脚本按钮。在弹出的对话框中确认安装即可。
+推荐使用 Mozilla Firefox 浏览器安装以获得最好的使用效果。
+
+对于 Firefox 浏览器的用户，您首先需要安装 [https://addons.mozilla.org/zh-CN/firefox/addon/greasemonkey/ GreaseMonkey 扩展]。安装并重启浏览器后，[https://tiansh.github.io/yawf/ 打开项目主页https://tiansh.github.io/yawf/] 点击安装脚本按钮，在弹出的对话框中确认安装即可。
 
 其他浏览器的用户可以使用类似 GreaseMonkey 的工具，如Tampermonkey或暴力猴，安装该脚本，但会有一些兼容性的问题。作者不对使用其他浏览器的用户遇到的问题负责。
 
-==== Opera 或 Google Chrome ====
+==== Opera ====
 
-Opera 浏览器（需要 Webkit 版 Opera ，Opera 12 下无法使用）用户可以先安装[https://addons.opera.com/zh-cn/extensions/details/tampermonkey-beta/?display=en Tampermonkey Beta]以支持该脚本。<br />
+Opera 浏览器（需要新版 Opera 浏览器， Opera 12 下脚本无法工作）用户可以先安装[https://addons.opera.com/zh-cn/extensions/details/violent-monkey/?display=zh 暴力猴]或[https://addons.opera.com/zh-cn/extensions/details/tampermonkey-beta/?display=zh Tampermonkey Beta]（建议只安装其中一个）以支持该脚本。
+
+安装扩展之后，打开脚本主页，点击安装脚本，并根据您安装的扩展的指引确认即可。
+
+==== Google Chrome ====
+
 Google Chrome 浏览器用户可以先安装[https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo Tampermonkey]以支持该脚本。
-Chromium, Safari 及其他 webkit 内核浏览器可以参考以上的安装方式安装，但我本人不对这些浏览器上出现的任何情况作保证。
 
-目前已知的兼容性问题：
-* 无法使用右键菜单创建过滤器
-* 设置中自定义 CSS 的输入框排版有点小问题
+安装扩展后，从项目主页安装脚本。扩展将会显示一个确认页面，点击安装（请勿点击安装到Chrome）即可安装成功。
+
+==== 其他浏览器 ====
+
+'''脚本仅支持以上浏览器，对其他浏览器是否能够使用，脚本将不提供任何支持。我可能不会修复您遇到的问题。'''但您可以仍然可以使用相应的扩展安装脚本：
+
+Safari 用户可以尝试安装 [http://javascript-blocker.toggleable.com/ JavaScript Blocker] ，安装该扩展并安装脚本后，记得在扩展的下拉菜单中允许本脚本的运行。因为 Safari 已停止 Windows 版本的开发，我手头没有可以测试的环境，所以不考虑支持该浏览器。
+
+Chromium 及其他 webkit 内核浏览器可以参考 Chrome 的安装方式安装，但由于 Chromium 没有官方的打包，所以会有各种各样奇怪的版本，所以不打算提供支持。
+
+==== 兼容性问题 ====
+
+脚本最初设计为在 Mozilla Firefox 上运行。后来增加了对 Opera 和 Google Chrome 的支持。但仍有一些功能由于技术原因仅支持 Mozilla Firefox 浏览器，如果您使用其他的浏览器，会有以下兼容性问题：
+* 无法使用右键菜单创建过滤器：这是由于浏览器不支持脚本自定义右键菜单导致的，在您的浏览器支持该功能前该问题不会得到解决；
+* 设置中自定义 CSS 的输入框排版有点小问题。
+
+==== 隐私与安全 ====
+
+请确认您安装的脚本是否来自以下页面（随选择的语言不通，网址中语言部分可能会有少许不同）：
+* 脚本主页： https://tiansh.github.io/yawf/zh-cn.html
+* OpenUserJS： https://openuserjs.org/scripts/ts/Yet_Another_Weibo_Filter
+* Greasy Fork： https://greasyfork.org/zh-CN/scripts/3249-yet-another-weibo-filter
+如果您安装自其他的途径，请务必确认来源的可靠性。'''安装被恶意篡改的脚本可能侵犯您的隐私及上网安全'''：如搜集您的浏览数据，盗窃您的密码，自动添加关注，甚至以您的名义发布内容等等。而且这些恶意行为并不仅限于微博网站，而是您访问的所有网站。
+
+脚本的隐私声明见[https://tiansh.github.io/yawf/ 脚本主页]。
 
 ==== 安装后没有变化或者排版混乱 ====
 
