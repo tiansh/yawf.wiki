@@ -42,10 +42,10 @@ Chromium 及其他 webkit 内核浏览器可以参考 Chrome 的安装方式安�
 
 ==== 隐私与安全 ====
 
-请确认您安装的脚本是否来自以下页面（随选择的语言不通，网址中语言部分可能会有少许不同）：
-* 脚本主页： https://tiansh.github.io/yawf/zh-cn.html
-* OpenUserJS： https://openuserjs.org/scripts/ts/Yet_Another_Weibo_Filter
-* Greasy Fork： https://greasyfork.org/zh-CN/scripts/3249-yet-another-weibo-filter
+请确认您安装的脚本是否来自以下页面之一（随选择的语言不通，网址中语言部分可能会有少许不同）：
+* 脚本主页： <b>https://tiansh.github.io/yawf/</b>zh-cn<b>.html</b>
+* OpenUserJS： <b>https://openuserjs.org/scripts/ts/Yet_Another_Weibo_Filter</b>
+* Greasy Fork： <b>https://greasyfork.org/</b>zh-CN<b>/scripts/3249-yet-another-weibo-filter</b>
 如果您安装自其他的途径，请务必确认来源的可靠性。'''安装被恶意篡改的脚本可能侵犯您的隐私及上网安全'''：如搜集您的浏览数据，盗窃您的密码，自动添加关注，甚至以您的名义发布内容等等。而且这些恶意行为并不仅限于微博网站，而是您访问的所有网站。
 
 脚本的隐私声明见[https://tiansh.github.io/yawf/ 脚本主页]。
@@ -56,7 +56,7 @@ Chromium 及其他 webkit 内核浏览器可以参考 Chrome 的安装方式安�
 * 脚本不支持 Opera 12 ， Firefox 19 等比较旧的版本，如果您正在使用的版本过于陈旧，请考虑升级您的浏览器。
 * 对 Firefox 用户，脚本不支持使用 Scriptish 和一些 UC 脚本实现的用户脚本宿主，需要使用 Greasemonkey 。
 * 您的浏览器如果不是最新版，请确认安装的 Greasemonkey / Tampermonkey / 暴力猴 是否和您的浏览器相适应，可能新版的扩展安装在旧版的浏览器上会出现问题。
-* 对 Chrome 用户，尤其是这世界上已知网络不好的某些地区的用户，可以试试手动更新一下 Tampermonkey 。
+* 对 Chrome 用户，尤其是这世界上已知网络不好的某些地区的用户，可以试试卸载并重新安装 Tampermonkey 。
 
 === 如何卸载脚本 ===
 
