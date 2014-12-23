@@ -43,9 +43,9 @@ Chromium 及其他 webkit 内核浏览器可以参考 Chrome 的安装方式安�
 ==== 隐私与安全 ====
 
 请确认您安装的脚本是否来自以下页面之一（随选择的语言不通，网址中语言部分可能会有少许不同）：
-* 脚本主页： <b>https://tiansh.github.io/yawf/</b>zh-cn<b>.html</b>
-* OpenUserJS： <b>https://openuserjs.org/scripts/ts/Yet_Another_Weibo_Filter</b>
-* Greasy Fork： <b>https://greasyfork.org/</b>zh-CN<b>/scripts/3249-yet-another-weibo-filter</b>
+* 脚本主页： <b>https:/<span></span>/tiansh.github.<span></span>io/yawf/</b>zh-cn<b>.html</b>
+* OpenUserJS： <b>https:/<span></span>/openuserjs.<span></span>org/scripts/ts/Yet_Another_Weibo_Filter</b>
+* Greasy Fork： <b>https:/<span></span>/greasyfork.<span></span>org/</b>zh-CN<b>/scripts/3249-yet-another-weibo-filter</b>
 如果您安装自其他的途径，请务必确认来源的可靠性。'''安装被恶意篡改的脚本可能侵犯您的隐私及上网安全'''：如搜集您的浏览数据，盗窃您的密码，自动添加关注，甚至以您的名义发布内容等等。而且这些恶意行为并不仅限于微博网站，而是您访问的所有网站。
 
 脚本的隐私声明见[https://tiansh.github.io/yawf/ 脚本主页]。
