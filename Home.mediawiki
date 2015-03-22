@@ -1,4 +1,5 @@
 Yet Another Weibo Filter (YAWF)
 
-[https://tiansh.github.io/yawf/ 脚本主页 Script Homepage https://tiansh.github.io/yawf/]<br />
-[https://tiansh.github.io/yawf/Yet_Another_Weibo_Filter.user.js 安装脚本 Install Script]
+[https://tiansh.github.io/yawf/ 脚本主页 Script Homepage]<br />
+[https://tiansh.github.io/yawf/Yet_Another_Weibo_Filter.user.js 安装脚本 Install Script]<br />
+[https://tiansh.github.io/yawf/fqa.html 常见问题 Frequently Questioned Answers]<br />
